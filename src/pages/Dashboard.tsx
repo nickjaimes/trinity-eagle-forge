@@ -6,23 +6,6 @@ import { Cpu, Eye, Shield, Lock, Zap, Code, Smartphone, CheckCircle } from "luci
 const Dashboard = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-background via-background to-primary/5">
-      {/* Header */}
-      <header className="border-b bg-card/50 backdrop-blur-sm sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <Shield className="h-8 w-8 text-primary" />
-            <h1 className="text-2xl font-bold">SG APP BUILDER</h1>
-          </div>
-          <nav className="flex gap-4">
-            <Button variant="ghost" asChild>
-              <Link to="/builder">App Builder</Link>
-            </Button>
-            <Button variant="ghost" asChild>
-              <Link to="/trinity">TRINITY AI</Link>
-            </Button>
-          </nav>
-        </div>
-      </header>
 
       {/* Hero Section */}
       <section className="container mx-auto px-4 py-20 text-center">
