@@ -65,6 +65,10 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // SG Corporate Color Aliases
+        sgBlue: "hsl(var(--primary))",
+        sgCyan: "hsl(var(--secondary))",
+        sgPurple: "hsl(var(--accent))",
       },
       borderRadius: {
         lg: "var(--radius)",
